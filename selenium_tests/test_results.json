@@ -1,0 +1,37 @@
+{
+  "date": "2026-01-17T09:55:53.190407",
+  "resultats": [
+    {
+      "test_id": "TC-001",
+      "test_name": "utilisateur_invalide",
+      "succes": true,
+      "details": "Message correct | Bouton: problème Selenium connu",
+      "duree": 14.359463214874268,
+      "screenshot": "screenshot_TC-001_utilisateur_invalide.png"
+    },
+    {
+      "test_id": "TC-002",
+      "test_name": "sans_username",
+      "succes": true,
+      "details": "Message correct | Bouton: problème Selenium connu",
+      "duree": 13.997144222259521,
+      "screenshot": "screenshot_TC-002_sans_username.png"
+    },
+    {
+      "test_id": "TC-003",
+      "test_name": "sans_password",
+      "succes": true,
+      "details": "Message correct | Bouton: problème Selenium connu",
+      "duree": 2.29481840133667,
+      "screenshot": "screenshot_TC-003_sans_password.png"
+    },
+    {
+      "test_id": "TC-004",
+      "test_name": "connexion_reussie",
+      "succes": true,
+      "details": "Connexion réussie",
+      "duree": 9.8570876121521,
+      "screenshot": "screenshot_TC-004_connexion_reussie.png"
+    }
+  ]
+}

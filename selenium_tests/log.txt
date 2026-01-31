@@ -1,0 +1,203 @@
+python Tests_Check_Products.py
+
+============================================================    
+Test Case 1: Test de verification product
+
+============================================================    
+Test 1/6 - Vérification du produit: Sauce Labs Backpack ($29.99)
+============================================================    
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Sauce Labs Backpack
+  ✅ Produit 'Sauce Labs Backpack' trouvé dans la page
+  ✅ Prix correct: $29.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 1 complété en 12.95s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+Test 2/6 - Vérification du produit: Sauce Labs Bike Light ($29.99)
+============================================================
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Sauce Labs Bike Light
+  ✅ Produit 'Sauce Labs Bike Light' trouvé dans la page
+  ❌ Prix incorrect: $9.99 au lieu de $29.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 2 complété en 9.70s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+Test 3/6 - Vérification du produit: Sauce Labs Bolt T-Shirt ($15.99)
+============================================================
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Sauce Labs Bolt T-Shirt
+  ✅ Produit 'Sauce Labs Bolt T-Shirt' trouvé dans la page
+  ✅ Prix correct: $15.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 3 complété en 11.65s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+Test 4/6 - Vérification du produit: Sauce Labs Fleece Jacket ($49.99)
+============================================================
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Sauce Labs Fleece Jacket
+  ✅ Produit 'Sauce Labs Fleece Jacket' trouvé dans la page
+  ✅ Prix correct: $49.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 4 complété en 9.31s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+Test 5/6 - Vérification du produit: Sauce Labs Onesie ($7.99)
+============================================================
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Sauce Labs Onesie
+  ✅ Produit 'Sauce Labs Onesie' trouvé dans la page
+  ✅ Prix correct: $7.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 5 complété en 8.52s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+Test 6/6 - Vérification du produit: Test.allTheThings() T-Shirt (Red) ($15.99)
+============================================================
+🟢 Ouverture de Chrome...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+🟢 Vérification du produit...
+
+🔍 Vérification du produit: Test.allTheThings() T-Shirt (Red)
+  ✅ Produit 'Test.allTheThings() T-Shirt (Red)' trouvé dans la page
+  ✅ Prix correct: $15.99
+  ✅ Image visible
+  ✅ Bouton 'Add to cart' présent
+  ✅ Nom du produit cliquable - Page de détails correcte
+
+✅ Test 6 complété en 10.37s
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+RÉSUMÉ FINAL DES 6 TESTS INDIVIDUELS
+============================================================
+✅ PASS - Sauce Labs Backpack ($29.99)
+❌ FAIL - Sauce Labs Bike Light ($29.99)
+✅ PASS - Sauce Labs Bolt T-Shirt ($15.99)
+✅ PASS - Sauce Labs Fleece Jacket ($49.99)
+✅ PASS - Sauce Labs Onesie ($7.99)
+✅ PASS - Test.allTheThings() T-Shirt (Red) ($15.99)
+
+📊 Résultats des tests individuels:
+   Tests réussis: 5/6
+   Tests échoués: 1/6
+   Temps total: 80.87s
+   Taux de réussite: 83.3%
+🟢 Ouverture de Chrome pour les tests globaux...
+✅ Chrome portable ouvert
+🟢 Navigation vers https://www.saucedemo.com/...
+🌐 Navigation: https://www.saucedemo.com/
+📄 Titre: Swag Labs
+🟢 Connexion avec standard_user...
+✅ Formulaire rempli: standard_user / ************
+
+🟢 Exécution des vérifications globales...
+
+✅ Page d'inventaire chargée
+
+============================================================
+ÉTAPE 1: Vérifier le nombre total de produits
+============================================================
+Nombre de produits trouvés: 6
+✅ Le nombre de produits est correct (6)
+
+============================================================
+ÉTAPE 3: Vérification spéciale - Sauce Labs Backpack
+============================================================
+✅ Clic sur 'Sauce Labs Backpack' effectué
+  📄 Titre de la page de détails: Sauce Labs Backpack
+  📸 Capture d'écran sauvegardée: reports\backpack_detail_201215.png
+✅ Retour à la liste des produits effectué
+✅ Vérification: nous sommes bien revenu à la liste des produits
+============================================================
+Total de vérifications: 3
+✅ Réussi: 3
+❌ Échoué: 0
+Taux de réussite: 100.0%
+
+✅ Tests globaux complétés avec succès!
+🟢 Fermeture de Chrome...
+🔴 Navigateur fermé
+
+============================================================
+GÉNÉRATION DU RAPPORT
+============================================================
+✅ Rapport généré: reports\test_report_20260116_201219.html
+📊 Ouvrir le fichier dans un navigateur pour voir le rapport détaillé
+
+============================================================
+Temps total: 95.64s
+Nombre de cas de test exécutés: 1

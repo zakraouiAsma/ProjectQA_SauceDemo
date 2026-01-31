@@ -1,0 +1,46 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="8.868027999999933">
+<testsuite name="Paiment_processus.spec.ts" timestamp="2026-01-16T20:12:53.344Z" hostname="chromium" tests="2" failures="0" skipped="0" time="11.646" errors="0">
+<testcase name="Checkout Process with Stats › Complete checkout with one item" classname="Paiment_processus.spec.ts" time="6.778">
+<system-out>
+<![CDATA[setup: 6.142s
+add-to-cart: 16.024ms
+go-to-cart: 46.505ms
+checkout-process: 152.351ms
+complete-purchase: 75.402ms
+✅ Test completed in 316ms
+
+📊 Test Statistics Summary:
+==========================
+Total Tests: 1
+Passed: 1
+Failed: 0
+Success Rate: 100.0%
+Total Execution Time: 316ms
+Average Test Duration: 316ms
+
+Individual Test Results:
+✅ Complete checkout with one item: 316ms
+]]>
+</system-out>
+</testcase>
+<testcase name="Checkout Process with Stats › Checkout with multiple items" classname="Paiment_processus.spec.ts" time="4.868">
+<system-out>
+<![CDATA[setup: 4.157s
+✅ Test completed in 361ms
+
+📊 Test Statistics Summary:
+==========================
+Total Tests: 1
+Passed: 1
+Failed: 0
+Success Rate: 100.0%
+Total Execution Time: 361ms
+Average Test Duration: 361ms
+
+Individual Test Results:
+✅ Checkout with multiple items: 361ms
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
